@@ -1,0 +1,20 @@
+{
+  "name": "sonar-night-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Omega agent team that triages SonarQube issues overnight, hands safe fixes to Tirion, and writes a morning report.",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/run.mjs",
+    "demo": "node src/run.mjs --fixture --cycles 2 --interval-seconds 2",
+    "run:6h": "node src/run.mjs --hours 6 --interval-minutes 15",
+    "test": "node --test test/night-watch.test.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.8.3",
+    "@future-agi/omega-memory": "1.8.3",
+    "@future-agi/omega-sdk": "1.8.3"
+  }
+}
