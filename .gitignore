@@ -2,4 +2,7 @@ node_modules/
 .env
 runs/*
 !runs/.gitkeep
+!runs/2026-12-21-final5/
+!runs/2026-12-21-final5/run-log.jsonl
+!runs/2026-12-21-final5/morning-report.md
 .tmp-nightwatch-*/
